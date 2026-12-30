@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>도배 현장 관리 · 연속 현장형 MVP</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="app" id="app">
+  <aside class="desktop-sidebar" id="desktop-sidebar" aria-label="PC 메뉴"></aside>
+  <div id="fig-status" aria-hidden="true"></div>
+  <header class="app-header" id="header"></header>
+  <main class="app-main" id="main" aria-label="현장 관리 내용"></main>
+  <footer class="app-footer" id="footer"></footer>
+  <div id="live" class="status-live" role="status" aria-live="polite"></div>
+  <div id="flash" class="flash" aria-hidden="true" hidden></div>
+</div>
+<script src="./script.js"></script>
+</body>
+</html>
